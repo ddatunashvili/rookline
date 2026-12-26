@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+engine/
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.db*
+*.sqlite*
+*.pgn
+*.log
+.smoke*/
+__pycache__/

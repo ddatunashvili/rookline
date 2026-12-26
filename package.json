@@ -1,0 +1,88 @@
+{
+  "name": "rookline",
+  "productName": "Rookline",
+  "private": true,
+  "description": "Learn chess openings, gambits and tactics with offline Stockfish analysis.",
+  "author": "ddatunashvili",
+  "repository": "github:ddatunashvili/rookline",
+  "version": "1.0.0",
+  "main": "main.cjs",
+  "scripts": {
+    "dist": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/run.ps1 dist",
+    "sign:update": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/sign.ps1",
+    "start": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/run.ps1 start",
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/run.ps1 build",
+    "test": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/run.ps1 test"
+  },
+  "overrides": {
+    "electron-updater": {
+      "semver": "7.8.6"
+    }
+  },
+  "build": {
+    "appId": "io.github.ddatunashvili.rookline",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "main.cjs",
+      "preload.cjs",
+      "updates.cjs",
+      "release-public.json",
+      "claude.cjs",
+      "engine.cjs",
+      "index.html",
+      "dist/app.js",
+      "dist/app.css",
+      "dist/*.woff2",
+      "dist/castle-*.svg",
+      "assets/*.svg",
+      "assets/icon.png",
+      "!node_modules/chess.js/benchmarks/**"
+    ],
+    "extraResources": [
+      {
+        "from": "dist/stockfish/stockfish-windows-x86-64.exe",
+        "to": "engine/stockfish.exe"
+      },
+      {
+        "from": "licenses",
+        "to": "licenses"
+      },
+      "README.md"
+    ],
+    "win": {
+      "target": "nsis",
+      "icon": "assets/icon.png"
+    },
+    "nsis": {
+      "artifactName": "Rookline-Setup-${version}.exe",
+      "perMachine": false
+    },
+    "publish": {
+      "provider": "github",
+      "owner": "ddatunashvili",
+      "repo": "rookline"
+    },
+    "compression": "normal"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^6.0.0",
+    "@fontsource-variable/manrope": "^6.0.0",
+    "chess.js": "^1.4.0",
+    "electron-updater": "^6.8.11",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "^2.6.2",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "electron": "^41.5.0",
+    "electron-builder": "^26.18.0",
+    "esbuild": "^0.28.2",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2"
+  }
+}

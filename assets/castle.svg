@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 148">
+<defs>
+<linearGradient id="sky" x2=".1" y2="1"><stop stop-color="#477874"/><stop offset=".73" stop-color="#e2ba79"/></linearGradient>
+<linearGradient id="veil"><stop stop-color="#203c36"/><stop offset=".39" stop-color="#203c36" stop-opacity=".95"/><stop offset=".78" stop-color="#203c36" stop-opacity="0"/></linearGradient>
+<path id="pine" d="M0 0l-4 11 2-1-5 10 3-2-6 13 10-3 10 3-6-13 3 2-5-10 2 1Z"/>
+<g id="trees"><use href="#pine"/><use href="#pine" x="12" y="7"/><use href="#pine" x="20" y="-3"/><use href="#pine" x="29" y="4"/><use href="#pine" x="43" y="-10"/></g>
+</defs>
+<path fill="url(#sky)" d="M0 0h470v148H0z"/><circle cx="369" cy="61" r="40" fill="#ffe2a2"/>
+<path fill="#ffe9b9" opacity=".4" d="M330 47h-81l40-6 11 1 8-2zm140-15h-69l22-4 8 1 39-7zM315 65h63l-32-4z"/>
+<path fill="#7d9784" d="M0 93l215-22 40 13 46-24 23 11 13-4 51 17 45-19 6 2 31-14v95H0Z"/>
+<path fill="#507970" d="M0 112l236-26 54 14 28-11 32-2 38 11 82-27v77H0Z"/>
+<path fill="#325955" d="M209 108l53-2 41 12 22-7 35 5 110-32v64H209Z"/>
+<g fill="#203d38"><path d="M357 92V67h-3v-5h4v2h4v-2h4v2h4v-2h4v5h-3v13h8V48h-4v-7h5v3h5v-3h5v3h5v-3h5v7h-3v23h7V55l7-19 7 19v23h8V66h-2v-6h4v3h4v-3h4v3h4v-3h4v6h-3v31Z"/>
+<path d="M386 45V21h1v24z"/><path fill="#dc8947" d="M386 21q-9-5-20 0l4 2-4 4q9-4 20 1z"/>
+<path fill="#355348" d="M379 48h7v25h-7zM357 67h5v21h-5zM404 55h6v21h-6z"/>
+<path fill="#ffdb81" d="M388 53h2v6h-2zM411 58h2v5h-2zM365 70h2v4h-2z"/>
+<path d="M276 148l29-17 22-4 16-18 9-6 4-12 15-6 5-9 19-9 29 10 33 2 13-10v79Z"/>
+<path fill="#426257" d="M289 148l41-23 18-20 10-10 25-11-16 17-11 4-7 16-14 5-10 13z"/>
+<use href="#trees" x="425" y="64"/><use href="#trees" x="311" y="100"/></g>
+<g fill="#142e2a"><use href="#trees" transform="translate(393 102) scale(1.75)"/><use href="#trees" x="351" y="123"/><use href="#trees" transform="translate(239 111) scale(1.6)"/><path d="M260 148l210-34v34Z"/></g>
+<path stroke="#254842" fill="none" stroke-width="1.5" d="M310 33q4-2 7 2 1-4 6-4m-22-8q4-1 6 2 2-4 6-4m15 22q3-1 5 2 1-4 5-4"/>
+<path fill="url(#veil)" d="M0 0h470v148H0z"/></svg>

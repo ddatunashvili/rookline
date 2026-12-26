@@ -1,0 +1,49 @@
+.rook-coach {
+  margin-top: 8px;
+  padding: 9px 10px;
+  border-radius: 6px;
+  background: #262522;
+  color: #e6e4df;
+  font-size: 13px;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+  max-height: 165px;
+  overflow-y: auto;
+}
+.rook-coach .rook-coach-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.rook-coach .rook-coach-controls span {
+  flex: 1 1 150px;
+  color: #c6c4bc;
+  font-size: 12px;
+}
+.rook-coach .rook-coach-controls button {
+  background: #a1c96a;
+  color: #20251a;
+  border: 0;
+  border-radius: 5px;
+  padding: 6px 10px;
+  min-height: 30px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+.rook-coach .rook-coach-controls button:hover:enabled {
+  background: #b4da80;
+}
+.rook-coach .rook-coach-controls button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.rook-coach strong {
+  color: #b4da80;
+}
+.rook-coach .rook-coach-error {
+  display: block;
+  margin-top: 6px;
+  color: #fac18e;
+}

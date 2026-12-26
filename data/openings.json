@@ -1,0 +1,4363 @@
+[
+ {
+  "name": "King's Gambit",
+  "eco": "C33",
+  "color": "w",
+  "start": 2,
+  "intro": "Offer the f-pawn to pull Black’s e-pawn away from the center. The open f-file can become a highway for your rook.",
+  "title": "Accepted · King’s Knight",
+  "moves": [
+   "e4",
+   "e5",
+   "f4",
+   "exf4",
+   "Nf3",
+   "g5",
+   "h4",
+   "g4",
+   "Ne5",
+   "Nf6",
+   "d4",
+   "d6",
+   "Nd3",
+   "Nxe4",
+   "Bxf4"
+  ],
+  "note": "Nf3 stops the queen check on h4. Challenge the pawn chain with h4, then use the tempo on the knight to build a center.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    -47,
+    "exf4"
+   ],
+   [
+    -78,
+    "Nc3"
+   ],
+   [
+    -30,
+    "Be7"
+   ],
+   [
+    -81,
+    "Nc3"
+   ],
+   [
+    -108,
+    "g4"
+   ],
+   [
+    -107,
+    "Ne5"
+   ],
+   [
+    -89,
+    "Qe7"
+   ],
+   [
+    -81,
+    "d4"
+   ],
+   [
+    -86,
+    "d6"
+   ],
+   [
+    -83,
+    "Nd3"
+   ],
+   [
+    -89,
+    "Nxe4"
+   ],
+   [
+    -76,
+    "Bxf4"
+   ],
+   [
+    -76,
+    "Qe7"
+   ]
+  ]
+ },
+ {
+  "name": "King's Gambit",
+  "eco": "C33",
+  "color": "w",
+  "start": 2,
+  "intro": "Offer the f-pawn to pull Black’s e-pawn away from the center. The open f-file can become a highway for your rook.",
+  "title": "Falkbeer Countergambit",
+  "moves": [
+   "e4",
+   "e5",
+   "f4",
+   "d5",
+   "exd5",
+   "e4",
+   "d3",
+   "Nf6",
+   "dxe4",
+   "Nxe4",
+   "Nf3",
+   "Bc5"
+  ],
+  "note": "Black strikes back with d5. Take on d5 first. The advanced e-pawn cramps your knight until d3 undermines it.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    -47,
+    "exf4"
+   ],
+   [
+    -24,
+    "exd5"
+   ],
+   [
+    -17,
+    "exf4"
+   ],
+   [
+    9,
+    "Bb5+"
+   ],
+   [
+    82,
+    "Qxd5"
+   ],
+   [
+    74,
+    "dxe4"
+   ],
+   [
+    63,
+    "Nxe4"
+   ],
+   [
+    43,
+    "Nf3"
+   ],
+   [
+    54,
+    "c6"
+   ],
+   [
+    96,
+    "Qe2"
+   ]
+  ]
+ },
+ {
+  "name": "King's Gambit",
+  "eco": "C33",
+  "color": "w",
+  "start": 2,
+  "intro": "Offer the f-pawn to pull Black’s e-pawn away from the center. The open f-file can become a highway for your rook.",
+  "title": "Trap · The exposed king",
+  "moves": [
+   "e4",
+   "e5",
+   "f4",
+   "exf4",
+   "Bc4",
+   "Qh4+",
+   "Kf1",
+   "d5",
+   "Bxd5",
+   "g5",
+   "Bxb7",
+   "Bxb7"
+  ],
+  "note": "The bishop gambit allows a check. Kf1 keeps the king off the open e-file. Taking on b7 is greedy and costs a bishop.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    -47,
+    "exf4"
+   ],
+   [
+    -78,
+    "Nc3"
+   ],
+   [
+    -63,
+    "Qh4+"
+   ],
+   [
+    -37,
+    "Kf1"
+   ],
+   [
+    -35,
+    "d5"
+   ],
+   [
+    -56,
+    "Bxd5"
+   ],
+   [
+    -66,
+    "g5"
+   ],
+   [
+    -70,
+    "Nc3"
+   ],
+   [
+    -516,
+    "Bxb7"
+   ],
+   [
+    -512,
+    "Nf3"
+   ]
+  ],
+  "trap": {
+   "attacker": "b",
+   "ply": 10,
+   "move": "Nc3",
+   "after": [
+    -75,
+    "Ne7"
+   ],
+   "note": "Leave the b7-pawn alone. Develop the knight to support the bishop on d5."
+  }
+ },
+ {
+  "name": "Queen's Gambit",
+  "eco": "D20",
+  "color": "w",
+  "start": 2,
+  "intro": "Trade a flank pawn for influence over d5. If Black accepts, build the center and recover the pawn with your bishop.",
+  "title": "Accepted · Classical",
+  "moves": [
+   "d4",
+   "d5",
+   "c4",
+   "dxc4",
+   "Nf3",
+   "Nf6",
+   "e3",
+   "e6",
+   "Bxc4",
+   "c5",
+   "O-O",
+   "a6",
+   "Qe2"
+  ],
+  "note": "Nf3 discourages e5. The quiet e3 opens a path for the bishop to recapture on c4 before castling.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    25,
+    "Nf3"
+   ],
+   [
+    27,
+    "e6"
+   ],
+   [
+    35,
+    "e3"
+   ],
+   [
+    29,
+    "a6"
+   ],
+   [
+    31,
+    "e3"
+   ],
+   [
+    34,
+    "e6"
+   ],
+   [
+    32,
+    "Bxc4"
+   ],
+   [
+    33,
+    "a6"
+   ],
+   [
+    32,
+    "O-O"
+   ],
+   [
+    28,
+    "a6"
+   ],
+   [
+    27,
+    "dxc5"
+   ],
+   [
+    22,
+    "b5"
+   ]
+  ]
+ },
+ {
+  "name": "Queen's Gambit",
+  "eco": "D20",
+  "color": "w",
+  "start": 2,
+  "intro": "Trade a flank pawn for influence over d5. If Black accepts, build the center and recover the pawn with your bishop.",
+  "title": "Declined · Orthodox",
+  "moves": [
+   "d4",
+   "d5",
+   "c4",
+   "e6",
+   "Nc3",
+   "Nf6",
+   "Bg5",
+   "Be7",
+   "e3",
+   "O-O",
+   "Nf3",
+   "Nbd7",
+   "Rc1",
+   "c6",
+   "Bd3"
+  ],
+  "note": "Pin the f6-knight and bring the rook to the c-file. Black prepares to free the light bishop with a pawn break.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    25,
+    "Nf3"
+   ],
+   [
+    27,
+    "e6"
+   ],
+   [
+    23,
+    "Nf3"
+   ],
+   [
+    27,
+    "Be7"
+   ],
+   [
+    24,
+    "Nf3"
+   ],
+   [
+    25,
+    "Be7"
+   ],
+   [
+    27,
+    "e3"
+   ],
+   [
+    26,
+    "O-O"
+   ],
+   [
+    27,
+    "Nf3"
+   ],
+   [
+    26,
+    "h6"
+   ],
+   [
+    26,
+    "Rc1"
+   ],
+   [
+    16,
+    "dxc4"
+   ],
+   [
+    37,
+    "h3"
+   ],
+   [
+    6,
+    "dxc4"
+   ]
+  ]
+ },
+ {
+  "name": "Queen's Gambit",
+  "eco": "D20",
+  "color": "w",
+  "start": 2,
+  "intro": "Trade a flank pawn for influence over d5. If Black accepts, build the center and recover the pawn with your bishop.",
+  "title": "Trap · The greedy pawn",
+  "moves": [
+   "d4",
+   "d5",
+   "c4",
+   "dxc4",
+   "e3",
+   "b5",
+   "a4",
+   "c6",
+   "axb5",
+   "cxb5",
+   "Qf3"
+  ],
+  "note": "Black tries to hold c4. Undermine b5 with a4. The queen on f3 attacks the rook on a8 across the newly opened diagonal.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    25,
+    "Nf3"
+   ],
+   [
+    27,
+    "e6"
+   ],
+   [
+    35,
+    "e3"
+   ],
+   [
+    8,
+    "e5"
+   ],
+   [
+    96,
+    "a4"
+   ],
+   [
+    94,
+    "bxa4"
+   ],
+   [
+    211,
+    "axb5"
+   ],
+   [
+    203,
+    "Nf6"
+   ],
+   [
+    371,
+    "Qf3"
+   ],
+   [
+    355,
+    "Nf6"
+   ]
+  ],
+  "trap": {
+   "attacker": "w",
+   "ply": 5,
+   "move": "e5",
+   "after": [
+    40,
+    "Bxc4"
+   ],
+   "note": "Give the c4-pawn back and challenge the center before White can undermine the queenside."
+  }
+ },
+ {
+  "name": "Evans Gambit",
+  "eco": "C51",
+  "color": "w",
+  "start": 6,
+  "intro": "Give up the b-pawn to dislodge the bishop from c5 and gain time for c3 and d4.",
+  "title": "Accepted · Main line",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "b4",
+   "Bxb4",
+   "c3",
+   "Ba5",
+   "d4",
+   "exd4",
+   "O-O",
+   "d6",
+   "cxd4"
+  ],
+  "note": "Hit the bishop with c3 and open the center. Castle quickly so your rook can join the attack.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    26,
+    "d4"
+   ],
+   [
+    19,
+    "Nf6"
+   ],
+   [
+    27,
+    "O-O"
+   ],
+   [
+    -21,
+    "Bxb4"
+   ],
+   [
+    -25,
+    "c3"
+   ],
+   [
+    -7,
+    "Be7"
+   ],
+   [
+    -29,
+    "d4"
+   ],
+   [
+    -15,
+    "exd4"
+   ],
+   [
+    -5,
+    "O-O"
+   ],
+   [
+    -4,
+    "d3"
+   ],
+   [
+    72,
+    "Qb3"
+   ],
+   [
+    11,
+    "Nf6"
+   ]
+  ]
+ },
+ {
+  "name": "Evans Gambit",
+  "eco": "C51",
+  "color": "w",
+  "start": 6,
+  "intro": "Give up the b-pawn to dislodge the bishop from c5 and gain time for c3 and d4.",
+  "title": "Declined",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "b4",
+   "Bb6",
+   "a4",
+   "a6",
+   "Nc3",
+   "Nf6",
+   "Nd5"
+  ],
+  "note": "Gain space on the queenside with a4. A knight on d5 puts pressure on b6 and f6.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    26,
+    "d4"
+   ],
+   [
+    19,
+    "Nf6"
+   ],
+   [
+    27,
+    "O-O"
+   ],
+   [
+    -21,
+    "Bxb4"
+   ],
+   [
+    61,
+    "b5"
+   ],
+   [
+    33,
+    "a6"
+   ],
+   [
+    25,
+    "O-O"
+   ],
+   [
+    17,
+    "d6"
+   ],
+   [
+    19,
+    "O-O"
+   ],
+   [
+    25,
+    "O-O"
+   ]
+  ]
+ },
+ {
+  "name": "Smith-Morra Gambit",
+  "eco": "B21",
+  "color": "w",
+  "start": 4,
+  "intro": "Offer c3 against the Sicilian. The exchange clears both the c-file and d-file for active rooks.",
+  "title": "Accepted · Classical",
+  "moves": [
+   "e4",
+   "c5",
+   "d4",
+   "cxd4",
+   "c3",
+   "dxc3",
+   "Nxc3",
+   "Nc6",
+   "Nf3",
+   "d6",
+   "Bc4",
+   "e6",
+   "O-O",
+   "Nf6",
+   "Qe2",
+   "Be7",
+   "Rd1"
+  ],
+  "note": "Develop both knights, aim the bishop at f7 and put the rook opposite the queen on d8.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    38,
+    "Nf3"
+   ],
+   [
+    -2,
+    "cxd4"
+   ],
+   [
+    3,
+    "Qxd4"
+   ],
+   [
+    -22,
+    "dxc3"
+   ],
+   [
+    -27,
+    "Nxc3"
+   ],
+   [
+    -34,
+    "Nc6"
+   ],
+   [
+    -30,
+    "Nf3"
+   ],
+   [
+    -32,
+    "e6"
+   ],
+   [
+    -33,
+    "b4"
+   ],
+   [
+    -26,
+    "e6"
+   ],
+   [
+    -23,
+    "O-O"
+   ],
+   [
+    -26,
+    "Be7"
+   ],
+   [
+    -25,
+    "Qe2"
+   ],
+   [
+    -22,
+    "Be7"
+   ],
+   [
+    -21,
+    "Rd1"
+   ],
+   [
+    -22,
+    "e5"
+   ]
+  ]
+ },
+ {
+  "name": "Smith-Morra Gambit",
+  "eco": "B21",
+  "color": "w",
+  "start": 4,
+  "intro": "Offer c3 against the Sicilian. The exchange clears both the c-file and d-file for active rooks.",
+  "title": "Trap · Siberian",
+  "moves": [
+   "e4",
+   "c5",
+   "d4",
+   "cxd4",
+   "c3",
+   "dxc3",
+   "Nxc3",
+   "Nc6",
+   "Nf3",
+   "e6",
+   "Bc4",
+   "Qc7",
+   "O-O",
+   "Nf6",
+   "Qe2",
+   "Ng4",
+   "h3",
+   "Nd4",
+   "Nxd4",
+   "Qh2#"
+  ],
+  "note": "Watch Black’s queen on c7. The knight on d4 deflects the defender of h2. White should avoid h3 and guard the diagonal.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    38,
+    "Nf3"
+   ],
+   [
+    -2,
+    "cxd4"
+   ],
+   [
+    3,
+    "Qxd4"
+   ],
+   [
+    -22,
+    "dxc3"
+   ],
+   [
+    -27,
+    "Nxc3"
+   ],
+   [
+    -34,
+    "Nc6"
+   ],
+   [
+    -30,
+    "Nf3"
+   ],
+   [
+    -32,
+    "e6"
+   ],
+   [
+    -23,
+    "Bc4"
+   ],
+   [
+    -25,
+    "a6"
+   ],
+   [
+    4,
+    "O-O"
+   ],
+   [
+    13,
+    "a6"
+   ],
+   [
+    113,
+    "Re1"
+   ],
+   [
+    51,
+    "d6"
+   ],
+   [
+    68,
+    "Nb5"
+   ],
+   [
+    -345,
+    "Nd4"
+   ],
+   [
+    -289,
+    "hxg4"
+   ],
+   [
+    -9999,
+    "Qh2#"
+   ],
+   [
+    -10000,
+    null
+   ]
+  ],
+  "trap": {
+   "attacker": "b",
+   "ply": 16,
+   "move": "Nb5",
+   "after": [
+    70,
+    "Qb8"
+   ],
+   "note": "Attack the queen on c7 with the knight. This breaks the pressure on h2 without weakening the king."
+  }
+ },
+ {
+  "name": "Danish Gambit",
+  "eco": "C21",
+  "color": "w",
+  "start": 4,
+  "intro": "Spend one or two pawns to open the long diagonals. Your bishops need immediate targets before Black develops.",
+  "title": "Schlechter Defense",
+  "moves": [
+   "e4",
+   "e5",
+   "d4",
+   "exd4",
+   "c3",
+   "dxc3",
+   "Bc4",
+   "cxb2",
+   "Bxb2",
+   "d5",
+   "Bxd5",
+   "Nf6",
+   "Bxf7+",
+   "Kxf7",
+   "Qxd8",
+   "Bb4+",
+   "Qd2",
+   "Bxd2+",
+   "Nxd2"
+  ],
+  "note": "Black gives material back with d5. The apparent queen win on d8 allows Bb4+, a skewer that restores the balance.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    -6,
+    "exd4"
+   ],
+   [
+    -5,
+    "Nf3"
+   ],
+   [
+    -41,
+    "Qe7"
+   ],
+   [
+    -17,
+    "Nxc3"
+   ],
+   [
+    -57,
+    "cxb2"
+   ],
+   [
+    -65,
+    "Bxb2"
+   ],
+   [
+    -60,
+    "Bb4+"
+   ],
+   [
+    -62,
+    "exd5"
+   ],
+   [
+    -73,
+    "Nf6"
+   ],
+   [
+    -66,
+    "Nc3"
+   ],
+   [
+    -388,
+    "Kxf7"
+   ],
+   [
+    -383,
+    "Qb3+"
+   ],
+   [
+    -501,
+    "Bb4+"
+   ],
+   [
+    1,
+    "Qd2"
+   ],
+   [
+    -3,
+    "Bxd2+"
+   ],
+   [
+    -8,
+    "Nxd2"
+   ],
+   [
+    -21,
+    "Na6"
+   ]
+  ]
+ },
+ {
+  "name": "Danish Gambit",
+  "eco": "C21",
+  "color": "w",
+  "start": 4,
+  "intro": "Spend one or two pawns to open the long diagonals. Your bishops need immediate targets before Black develops.",
+  "title": "Single pawn",
+  "moves": [
+   "e4",
+   "e5",
+   "d4",
+   "exd4",
+   "c3",
+   "dxc3",
+   "Nxc3",
+   "Nc6",
+   "Nf3",
+   "Bb4",
+   "Bc4",
+   "d6",
+   "O-O"
+  ],
+  "note": "Recapture with the knight to keep the b-pawn. Focus on rapid development and king safety.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    -6,
+    "exd4"
+   ],
+   [
+    -5,
+    "Nf3"
+   ],
+   [
+    -41,
+    "Qe7"
+   ],
+   [
+    -17,
+    "Nxc3"
+   ],
+   [
+    -4,
+    "Nc6"
+   ],
+   [
+    -4,
+    "Bc4"
+   ],
+   [
+    -27,
+    "Bb4"
+   ],
+   [
+    -14,
+    "Bc4"
+   ],
+   [
+    -8,
+    "Bxc3+"
+   ],
+   [
+    1,
+    "Ng5"
+   ],
+   [
+    -21,
+    "Bxc3"
+   ]
+  ]
+ },
+ {
+  "name": "Budapest Gambit",
+  "eco": "A52",
+  "color": "b",
+  "start": 3,
+  "intro": "Challenge c4 with an immediate e5. Use an active knight and bishop to regain the pawn on e5.",
+  "title": "Adler Variation",
+  "moves": [
+   "d4",
+   "Nf6",
+   "c4",
+   "e5",
+   "dxe5",
+   "Ng4",
+   "Nf3",
+   "Bc5",
+   "e3",
+   "Nc6",
+   "Be2",
+   "Ngxe5",
+   "O-O",
+   "O-O"
+  ],
+  "note": "Bc5 puts pressure on f2. Add another attacker with Nc6 before recovering on e5.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    29,
+    "c4"
+   ],
+   [
+    25,
+    "e6"
+   ],
+   [
+    64,
+    "dxe5"
+   ],
+   [
+    80,
+    "Ng4"
+   ],
+   [
+    70,
+    "e3"
+   ],
+   [
+    39,
+    "Nc6"
+   ],
+   [
+    54,
+    "e3"
+   ],
+   [
+    52,
+    "Nc6"
+   ],
+   [
+    49,
+    "a3"
+   ],
+   [
+    41,
+    "Ngxe5"
+   ],
+   [
+    31,
+    "a3"
+   ],
+   [
+    46,
+    "Nxf3+"
+   ],
+   [
+    72,
+    "Ne1"
+   ]
+  ]
+ },
+ {
+  "name": "Budapest Gambit",
+  "eco": "A52",
+  "color": "b",
+  "start": 3,
+  "intro": "Challenge c4 with an immediate e5. Use an active knight and bishop to regain the pawn on e5.",
+  "title": "Trap · Smothered mate",
+  "moves": [
+   "d4",
+   "Nf6",
+   "c4",
+   "e5",
+   "dxe5",
+   "Ng4",
+   "Bf4",
+   "Nc6",
+   "Nf3",
+   "Bb4+",
+   "Nbd2",
+   "Qe7",
+   "a3",
+   "Ngxe5",
+   "axb4",
+   "Nd3#"
+  ],
+  "note": "Qe7 pins the e-pawn to the king. Taking the bishop lets the knight land on d3 with mate.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    29,
+    "c4"
+   ],
+   [
+    25,
+    "e6"
+   ],
+   [
+    64,
+    "dxe5"
+   ],
+   [
+    80,
+    "Ng4"
+   ],
+   [
+    70,
+    "e3"
+   ],
+   [
+    47,
+    "Bb4+"
+   ],
+   [
+    97,
+    "Nf3"
+   ],
+   [
+    45,
+    "Bb4+"
+   ],
+   [
+    46,
+    "Nbd2"
+   ],
+   [
+    52,
+    "d6"
+   ],
+   [
+    68,
+    "a3"
+   ],
+   [
+    63,
+    "Bc5"
+   ],
+   [
+    28,
+    "Nxe5"
+   ],
+   [
+    -9999,
+    "Nd3#"
+   ],
+   [
+    -10000,
+    null
+   ]
+  ],
+  "trap": {
+   "attacker": "b",
+   "ply": 14,
+   "move": "Nxe5",
+   "after": [
+    40,
+    "Nxe5"
+   ],
+   "note": "Remove the knight on e5 before it can deliver mate on d3."
+  }
+ },
+ {
+  "name": "Benko Gambit",
+  "eco": "A57",
+  "color": "b",
+  "start": 5,
+  "intro": "Offer the b-pawn to open long-term queenside pressure. A bishop on g7 and rooks on the a- and b-files work together.",
+  "title": "Fully accepted",
+  "moves": [
+   "d4",
+   "Nf6",
+   "c4",
+   "c5",
+   "d5",
+   "b5",
+   "cxb5",
+   "a6",
+   "bxa6",
+   "Bxa6",
+   "Nc3",
+   "d6",
+   "e4",
+   "Bxf1",
+   "Kxf1",
+   "g6"
+  ],
+  "note": "Trade on f1 to take away castling rights. Prepare Bg7 to attack the queenside from a distance.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    29,
+    "c4"
+   ],
+   [
+    25,
+    "e6"
+   ],
+   [
+    54,
+    "d5"
+   ],
+   [
+    62,
+    "g6"
+   ],
+   [
+    72,
+    "Nf3"
+   ],
+   [
+    68,
+    "a6"
+   ],
+   [
+    65,
+    "e3"
+   ],
+   [
+    51,
+    "e6"
+   ],
+   [
+    104,
+    "Nc3"
+   ],
+   [
+    72,
+    "g6"
+   ],
+   [
+    65,
+    "Nf3"
+   ],
+   [
+    59,
+    "Bxf1"
+   ],
+   [
+    74,
+    "Kxf1"
+   ],
+   [
+    85,
+    "g6"
+   ],
+   [
+    68,
+    "Nf3"
+   ]
+  ]
+ },
+ {
+  "name": "Benko Gambit",
+  "eco": "A57",
+  "color": "b",
+  "start": 5,
+  "intro": "Offer the b-pawn to open long-term queenside pressure. A bishop on g7 and rooks on the a- and b-files work together.",
+  "title": "Half accepted",
+  "moves": [
+   "d4",
+   "Nf6",
+   "c4",
+   "c5",
+   "d5",
+   "b5",
+   "cxb5",
+   "a6",
+   "e3",
+   "g6",
+   "Nc3",
+   "Bg7",
+   "Nf3",
+   "O-O"
+  ],
+  "note": "If White declines a6, develop the dark bishop and castle. Keep the option of taking on b5.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    29,
+    "c4"
+   ],
+   [
+    25,
+    "e6"
+   ],
+   [
+    54,
+    "d5"
+   ],
+   [
+    62,
+    "g6"
+   ],
+   [
+    72,
+    "Nf3"
+   ],
+   [
+    68,
+    "a6"
+   ],
+   [
+    65,
+    "e3"
+   ],
+   [
+    65,
+    "e6"
+   ],
+   [
+    82,
+    "Nc3"
+   ],
+   [
+    81,
+    "Bg7"
+   ],
+   [
+    78,
+    "Nf3"
+   ],
+   [
+    77,
+    "O-O"
+   ],
+   [
+    88,
+    "a4"
+   ]
+  ]
+ },
+ {
+  "name": "Englund Gambit",
+  "eco": "A40",
+  "color": "b",
+  "start": 1,
+  "intro": "An offbeat and risky reply to d4. Attack e5 and learn how White can neutralize the early queen sortie.",
+  "title": "White’s defense",
+  "moves": [
+   "d4",
+   "e5",
+   "dxe5",
+   "Nc6",
+   "Nf3",
+   "Qe7",
+   "Bf4",
+   "Qb4+",
+   "Bd2",
+   "Qxb2",
+   "Nc3",
+   "Bb4",
+   "Rb1",
+   "Qa3",
+   "Nd5"
+  ],
+  "note": "White develops with tempo by Nc3 and Rb1. Nd5 threatens a fork on c7 and exposes the cost of pawn hunting.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    111,
+    "dxe5"
+   ],
+   [
+    108,
+    "Nc6"
+   ],
+   [
+    139,
+    "Nf3"
+   ],
+   [
+    135,
+    "d5"
+   ],
+   [
+    155,
+    "Bf4"
+   ],
+   [
+    149,
+    "d6"
+   ],
+   [
+    149,
+    "Bd2"
+   ],
+   [
+    147,
+    "Qe7"
+   ],
+   [
+    169,
+    "Nc3"
+   ],
+   [
+    188,
+    "Bb4"
+   ],
+   [
+    186,
+    "Rb1"
+   ],
+   [
+    178,
+    "Qa3"
+   ],
+   [
+    176,
+    "Rb3"
+   ],
+   [
+    191,
+    "Ba5"
+   ]
+  ]
+ },
+ {
+  "name": "Englund Gambit",
+  "eco": "A40",
+  "color": "b",
+  "start": 1,
+  "intro": "An offbeat and risky reply to d4. Attack e5 and learn how White can neutralize the early queen sortie.",
+  "title": "Trap · Back rank",
+  "moves": [
+   "d4",
+   "e5",
+   "dxe5",
+   "Nc6",
+   "Nf3",
+   "Qe7",
+   "Bf4",
+   "Qb4+",
+   "Bd2",
+   "Qxb2",
+   "Bc3",
+   "Bb4",
+   "Qd2",
+   "Bxc3",
+   "Qxc3",
+   "Qc1#"
+  ],
+  "note": "Bc3 blocks the queen’s retreat but permits a pin. Deflect the queen from d1, then invade on c1.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    111,
+    "dxe5"
+   ],
+   [
+    108,
+    "Nc6"
+   ],
+   [
+    139,
+    "Nf3"
+   ],
+   [
+    135,
+    "d5"
+   ],
+   [
+    155,
+    "Bf4"
+   ],
+   [
+    149,
+    "d6"
+   ],
+   [
+    149,
+    "Bd2"
+   ],
+   [
+    147,
+    "Qe7"
+   ],
+   [
+    169,
+    "Nc3"
+   ],
+   [
+    -308,
+    "Bb4"
+   ],
+   [
+    -396,
+    "Bxb4"
+   ],
+   [
+    -568,
+    "Bxc3"
+   ],
+   [
+    -598,
+    "Nxc3"
+   ],
+   [
+    -9999,
+    "Qc1#"
+   ],
+   [
+    -10000,
+    null
+   ]
+  ],
+  "trap": {
+   "attacker": "b",
+   "ply": 10,
+   "move": "Nc3",
+   "after": [
+    186,
+    "Bb4"
+   ],
+   "note": "Develop the knight to c3. Keep the bishop on d2 and prepare to chase the queen with Rb1."
+  }
+ },
+ {
+  "name": "Scotch Gambit",
+  "eco": "C44",
+  "color": "w",
+  "start": 6,
+  "intro": "Develop the bishop with a threat on f7 instead of immediately recovering the d-pawn.",
+  "title": "Two Knights",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "d4",
+   "exd4",
+   "Bc4",
+   "Nf6",
+   "e5",
+   "d5",
+   "Bb5",
+   "Ne4",
+   "Nxd4",
+   "Bd7",
+   "Bxc6",
+   "bxc6",
+   "O-O"
+  ],
+  "note": "Drive the knight away with e5. Black counters by attacking the bishop with d5.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    26,
+    "d4"
+   ],
+   [
+    40,
+    "exd4"
+   ],
+   [
+    35,
+    "Nxd4"
+   ],
+   [
+    -5,
+    "Nf6"
+   ],
+   [
+    -14,
+    "e5"
+   ],
+   [
+    -14,
+    "d5"
+   ],
+   [
+    -15,
+    "Bb5"
+   ],
+   [
+    -15,
+    "Ne4"
+   ],
+   [
+    -13,
+    "Nxd4"
+   ],
+   [
+    -16,
+    "Bc5"
+   ],
+   [
+    6,
+    "Bxc6"
+   ],
+   [
+    14,
+    "bxc6"
+   ],
+   [
+    8,
+    "O-O"
+   ],
+   [
+    8,
+    "Bc5"
+   ]
+  ]
+ },
+ {
+  "name": "Scotch Gambit",
+  "eco": "C44",
+  "color": "w",
+  "start": 6,
+  "intro": "Develop the bishop with a threat on f7 instead of immediately recovering the d-pawn.",
+  "title": "Italian transposition",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "d4",
+   "exd4",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "cxd4",
+   "Bb4+",
+   "Bd2",
+   "Bxd2+",
+   "Nbxd2"
+  ],
+  "note": "Use c3 to rebuild the center and answer the bishop check by developing another piece.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    26,
+    "d4"
+   ],
+   [
+    40,
+    "exd4"
+   ],
+   [
+    35,
+    "Nxd4"
+   ],
+   [
+    -5,
+    "Nf6"
+   ],
+   [
+    31,
+    "c3"
+   ],
+   [
+    25,
+    "Nf6"
+   ],
+   [
+    13,
+    "cxd4"
+   ],
+   [
+    14,
+    "Bb4+"
+   ],
+   [
+    0,
+    "Bd2"
+   ],
+   [
+    -3,
+    "Nxe4"
+   ],
+   [
+    23,
+    "Nbxd2"
+   ],
+   [
+    22,
+    "d5"
+   ]
+  ]
+ },
+ {
+  "name": "Stafford Gambit",
+  "eco": "C42",
+  "color": "b",
+  "start": 5,
+  "intro": "A speculative knight offer in the Petrov. Black trades a pawn for quick development and threats against f2.",
+  "title": "Safe defense",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nf6",
+   "Nxe5",
+   "Nc6",
+   "Nxc6",
+   "dxc6",
+   "d3",
+   "Bc5",
+   "Be2",
+   "h5",
+   "c3"
+  ],
+  "note": "White can blunt the attack with d3 and Be2. The open d-file helps Black develop quickly.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    31,
+    "Nxe5"
+   ],
+   [
+    30,
+    "d6"
+   ],
+   [
+    171,
+    "Nxc6"
+   ],
+   [
+    148,
+    "dxc6"
+   ],
+   [
+    170,
+    "d3"
+   ],
+   [
+    191,
+    "Bc5"
+   ],
+   [
+    189,
+    "Be2"
+   ],
+   [
+    174,
+    "Ng4"
+   ],
+   [
+    229,
+    "c3"
+   ],
+   [
+    229,
+    "Qe7"
+   ]
+  ]
+ },
+ {
+  "name": "Stafford Gambit",
+  "eco": "C42",
+  "color": "b",
+  "start": 5,
+  "intro": "A speculative knight offer in the Petrov. Black trades a pawn for quick development and threats against f2.",
+  "title": "Trap · Queen sacrifice",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nf6",
+   "Nxe5",
+   "Nc6",
+   "Nxc6",
+   "dxc6",
+   "d3",
+   "Bc5",
+   "Bg5",
+   "Nxe4",
+   "Bxd8",
+   "Bxf2+",
+   "Ke2",
+   "Bg4#"
+  ],
+  "note": "The knight can move despite the pin. After White grabs the queen, force the king to e2 and deliver mate with Bg4.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    31,
+    "Nxe5"
+   ],
+   [
+    30,
+    "d6"
+   ],
+   [
+    171,
+    "Nxc6"
+   ],
+   [
+    148,
+    "dxc6"
+   ],
+   [
+    170,
+    "d3"
+   ],
+   [
+    191,
+    "Bc5"
+   ],
+   [
+    189,
+    "Be2"
+   ],
+   [
+    -223,
+    "Bxf2+"
+   ],
+   [
+    -379,
+    "Qe2"
+   ],
+   [
+    -9998,
+    "Bxf2+"
+   ],
+   [
+    -9999,
+    "Ke2"
+   ],
+   [
+    -9999,
+    "Bg4#"
+   ],
+   [
+    -10000,
+    null
+   ]
+  ],
+  "trap": {
+   "attacker": "b",
+   "ply": 10,
+   "move": "Be2",
+   "after": [
+    174,
+    "Ng4"
+   ],
+   "note": "Develop the bishop on e2 so it can defend g4. Avoid the misleading pin on the f6-knight."
+  }
+ },
+ {
+  "name": "Vienna Gambit",
+  "eco": "C29",
+  "color": "w",
+  "start": 4,
+  "intro": "Prepare f4 with the queen’s knight already developed. The e4-pawn has extra support.",
+  "title": "Main line",
+  "moves": [
+   "e4",
+   "e5",
+   "Nc3",
+   "Nf6",
+   "f4",
+   "d5",
+   "fxe5",
+   "Nxe4",
+   "Nf3",
+   "Be7",
+   "d4",
+   "O-O",
+   "Bd3"
+  ],
+  "note": "Black’s central counterstrike is the critical test. Hold e5 with d4 and develop with tempo against e4.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    9,
+    "Nc6"
+   ],
+   [
+    8,
+    "Nf3"
+   ],
+   [
+    -32,
+    "d5"
+   ],
+   [
+    -11,
+    "fxe5"
+   ],
+   [
+    -5,
+    "Nxe4"
+   ],
+   [
+    -3,
+    "Nf3"
+   ],
+   [
+    -2,
+    "Bc5"
+   ],
+   [
+    -8,
+    "d4"
+   ],
+   [
+    -10,
+    "Bb4"
+   ],
+   [
+    8,
+    "Bd3"
+   ],
+   [
+    -12,
+    "Nxc3"
+   ]
+  ]
+ },
+ {
+  "name": "Vienna Gambit",
+  "eco": "C29",
+  "color": "w",
+  "start": 4,
+  "intro": "Prepare f4 with the queen’s knight already developed. The e4-pawn has extra support.",
+  "title": "Accepted",
+  "moves": [
+   "e4",
+   "e5",
+   "Nc3",
+   "Nf6",
+   "f4",
+   "exf4",
+   "e5",
+   "Ng8",
+   "Nf3",
+   "d6",
+   "d4",
+   "dxe5",
+   "Qe2"
+  ],
+  "note": "Push e5 to drive the knight back. A queen on e2 pins the pawn and helps recover material.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    9,
+    "Nc6"
+   ],
+   [
+    8,
+    "Nf3"
+   ],
+   [
+    -32,
+    "d5"
+   ],
+   [
+    59,
+    "e5"
+   ],
+   [
+    93,
+    "Ng8"
+   ],
+   [
+    91,
+    "Nf3"
+   ],
+   [
+    36,
+    "d5"
+   ],
+   [
+    89,
+    "d4"
+   ],
+   [
+    65,
+    "dxe5"
+   ],
+   [
+    107,
+    "Qe2"
+   ],
+   [
+    72,
+    "Be7"
+   ]
+  ]
+ },
+ {
+  "name": "Albin Counter Gambit",
+  "eco": "D08",
+  "color": "b",
+  "start": 3,
+  "intro": "Answer the Queen’s Gambit by offering a central pawn. The advanced d4-pawn restricts the knight on b1.",
+  "title": "Main line",
+  "moves": [
+   "d4",
+   "d5",
+   "c4",
+   "e5",
+   "dxe5",
+   "d4",
+   "Nf3",
+   "Nc6",
+   "g3",
+   "Be6",
+   "Nbd2",
+   "Qd7",
+   "Bg2",
+   "O-O-O"
+  ],
+  "note": "Protect d4 with Nc6. Develop the bishop and queen so the king can castle long.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    25,
+    "Nf3"
+   ],
+   [
+    27,
+    "e6"
+   ],
+   [
+    114,
+    "dxe5"
+   ],
+   [
+    105,
+    "d4"
+   ],
+   [
+    52,
+    "g3"
+   ],
+   [
+    50,
+    "Nc6"
+   ],
+   [
+    60,
+    "Nbd2"
+   ],
+   [
+    57,
+    "Nge7"
+   ],
+   [
+    124,
+    "Bg2"
+   ],
+   [
+    111,
+    "Qd7"
+   ],
+   [
+    109,
+    "Bg2"
+   ],
+   [
+    116,
+    "Bh3"
+   ],
+   [
+    121,
+    "O-O"
+   ]
+  ]
+ },
+ {
+  "name": "Albin Counter Gambit",
+  "eco": "D08",
+  "color": "b",
+  "start": 3,
+  "intro": "Answer the Queen’s Gambit by offering a central pawn. The advanced d4-pawn restricts the knight on b1.",
+  "title": "Trap · Lasker",
+  "moves": [
+   "d4",
+   "d5",
+   "c4",
+   "e5",
+   "dxe5",
+   "d4",
+   "e3",
+   "Bb4+",
+   "Bd2",
+   "dxe3",
+   "Bxb4",
+   "exf2+",
+   "Ke2",
+   "fxg1=N+",
+   "Rxg1",
+   "Bg4+"
+  ],
+  "note": "The passed pawn promotes to a knight with check. The follow-up on g4 skewers the king and queen.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    25,
+    "Nf3"
+   ],
+   [
+    27,
+    "e6"
+   ],
+   [
+    114,
+    "dxe5"
+   ],
+   [
+    105,
+    "d4"
+   ],
+   [
+    52,
+    "g3"
+   ],
+   [
+    -22,
+    "Bb4+"
+   ],
+   [
+    -19,
+    "Bd2"
+   ],
+   [
+    -17,
+    "dxe3"
+   ],
+   [
+    -29,
+    "fxe3"
+   ],
+   [
+    -517,
+    "exf2+"
+   ],
+   [
+    -538,
+    "Kxf2"
+   ],
+   [
+    -536,
+    "fxg1=N+"
+   ],
+   [
+    -485,
+    "Ke1"
+   ],
+   [
+    -794,
+    "Bg4+"
+   ],
+   [
+    -840,
+    "Ke3"
+   ]
+  ],
+  "trap": {
+   "attacker": "b",
+   "ply": 10,
+   "move": "fxe3",
+   "after": [
+    -35,
+    "Qh4+"
+   ],
+   "note": "Remove the advanced pawn before it can capture on f2 with check."
+  }
+ },
+ {
+  "name": "Blackmar-Diemer Gambit",
+  "eco": "D00",
+  "color": "w",
+  "start": 2,
+  "intro": "Give up the e-pawn and use f3 to clear the f-file for attacking play.",
+  "title": "Teichmann Defense",
+  "moves": [
+   "d4",
+   "d5",
+   "e4",
+   "dxe4",
+   "Nc3",
+   "Nf6",
+   "f3",
+   "exf3",
+   "Nxf3",
+   "Bg4",
+   "h3",
+   "Bxf3",
+   "Qxf3",
+   "c6",
+   "Be3"
+  ],
+  "note": "Challenge the pin with h3. If Black exchanges on f3, the queen develops toward the kingside.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    25,
+    "Nf3"
+   ],
+   [
+    -65,
+    "dxe4"
+   ],
+   [
+    -79,
+    "Nc3"
+   ],
+   [
+    -72,
+    "Nf6"
+   ],
+   [
+    -67,
+    "f3"
+   ],
+   [
+    -58,
+    "exf3"
+   ],
+   [
+    -50,
+    "Nxf3"
+   ],
+   [
+    -51,
+    "g6"
+   ],
+   [
+    -18,
+    "h3"
+   ],
+   [
+    -14,
+    "Bxf3"
+   ],
+   [
+    -13,
+    "Qxf3"
+   ],
+   [
+    -9,
+    "c6"
+   ],
+   [
+    -7,
+    "Be3"
+   ],
+   [
+    -11,
+    "e6"
+   ]
+  ]
+ },
+ {
+  "name": "Halloween Gambit",
+  "eco": "C47",
+  "color": "w",
+  "start": 6,
+  "intro": "A high-risk knight sacrifice. Practice using pawn advances to chase both enemy knights away from the center.",
+  "title": "Knight chase",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Nc3",
+   "Nf6",
+   "Nxe5",
+   "Nxe5",
+   "d4",
+   "Ng6",
+   "e5",
+   "Ng8",
+   "Bc4",
+   "d5",
+   "Bxd5"
+  ],
+  "note": "Push d4 and e5 with tempo. White has space but is down a piece and needs fast attacking play.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    26,
+    "d4"
+   ],
+   [
+    5,
+    "Nf6"
+   ],
+   [
+    19,
+    "Bb5"
+   ],
+   [
+    -155,
+    "Nxe5"
+   ],
+   [
+    -221,
+    "d4"
+   ],
+   [
+    -210,
+    "Ng6"
+   ],
+   [
+    -198,
+    "e5"
+   ],
+   [
+    -209,
+    "Ng8"
+   ],
+   [
+    -206,
+    "Bd3"
+   ],
+   [
+    -212,
+    "Bb4"
+   ],
+   [
+    -150,
+    "Bxd5"
+   ],
+   [
+    -186,
+    "Bb4"
+   ]
+  ]
+ },
+ {
+  "name": "Wing Gambit",
+  "eco": "B20",
+  "color": "w",
+  "start": 2,
+  "intro": "Use the b-pawn to lure the Sicilian c-pawn away from d4.",
+  "title": "Accepted",
+  "moves": [
+   "e4",
+   "c5",
+   "b4",
+   "cxb4",
+   "a3",
+   "d5",
+   "exd5",
+   "Qxd5",
+   "Nf3",
+   "e5",
+   "axb4",
+   "Bxb4",
+   "c3"
+  ],
+  "note": "Black hits the center before taking a second pawn. Use c3 with tempo against the bishop.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    38,
+    "Nf3"
+   ],
+   [
+    -43,
+    "cxb4"
+   ],
+   [
+    -40,
+    "a3"
+   ],
+   [
+    -49,
+    "e5"
+   ],
+   [
+    -28,
+    "exd5"
+   ],
+   [
+    -31,
+    "Qxd5"
+   ],
+   [
+    -43,
+    "Nf3"
+   ],
+   [
+    -48,
+    "e5"
+   ],
+   [
+    -52,
+    "axb4"
+   ],
+   [
+    -61,
+    "Bxb4"
+   ],
+   [
+    -61,
+    "Na3"
+   ],
+   [
+    -46,
+    "Be7"
+   ]
+  ]
+ },
+ {
+  "name": "From’s Gambit",
+  "eco": "A02",
+  "color": "b",
+  "start": 1,
+  "intro": "Counter Bird’s Opening by opening lines toward the weakened white king.",
+  "title": "Lasker Variation",
+  "moves": [
+   "f4",
+   "e5",
+   "fxe5",
+   "d6",
+   "exd6",
+   "Bxd6",
+   "Nf3",
+   "g5",
+   "d4",
+   "g4",
+   "Ne5",
+   "Bxe5",
+   "dxe5",
+   "Qxd1+",
+   "Kxd1",
+   "Nc6"
+  ],
+  "note": "The bishop aims at h2. Advance the g-pawn to chase the knight guarding that square.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    -21,
+    "c5"
+   ],
+   [
+    32,
+    "fxe5"
+   ],
+   [
+    34,
+    "d6"
+   ],
+   [
+    27,
+    "Nf3"
+   ],
+   [
+    26,
+    "Bxd6"
+   ],
+   [
+    27,
+    "Nf3"
+   ],
+   [
+    38,
+    "Nf6"
+   ],
+   [
+    122,
+    "g3"
+   ],
+   [
+    73,
+    "g4"
+   ],
+   [
+    70,
+    "Ne5"
+   ],
+   [
+    73,
+    "Bxe5"
+   ],
+   [
+    77,
+    "dxe5"
+   ],
+   [
+    70,
+    "Qxd1+"
+   ],
+   [
+    71,
+    "Kxd1"
+   ],
+   [
+    67,
+    "Be6"
+   ],
+   [
+    69,
+    "Nc3"
+   ]
+  ]
+ },
+ {
+  "name": "Lantern Gambit",
+  "eco": "A07",
+  "color": "w",
+  "start": 8,
+  "intro": "Borrow the Queen’s Gambit idea from a Réti setup. Offer c4 only after castling. Black’s king on e8 makes a quick queen check possible.",
+  "title": "Experiment · Réti crossover",
+  "moves": [
+   "Nf3",
+   "d5",
+   "g3",
+   "Nf6",
+   "Bg2",
+   "e6",
+   "O-O",
+   "Be7",
+   "c4",
+   "dxc4",
+   "Qa4+",
+   "c6",
+   "Qxc4",
+   "b5",
+   "Qc2"
+  ],
+  "note": "The check on a4 buys time to recover c4. Watch for b5 chasing the queen. If Black declines, d4 can lead to a Catalan structure.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    15,
+    "Nf6"
+   ],
+   [
+    15,
+    "d4"
+   ],
+   [
+    4,
+    "c5"
+   ],
+   [
+    10,
+    "Bg2"
+   ],
+   [
+    14,
+    "g6"
+   ],
+   [
+    24,
+    "c4"
+   ],
+   [
+    5,
+    "Nbd7"
+   ],
+   [
+    17,
+    "c4"
+   ],
+   [
+    24,
+    "c5"
+   ],
+   [
+    42,
+    "Qa4+"
+   ],
+   [
+    37,
+    "c6"
+   ],
+   [
+    34,
+    "Qxc4"
+   ],
+   [
+    35,
+    "O-O"
+   ],
+   [
+    34,
+    "Qc2"
+   ],
+   [
+    32,
+    "Bb7"
+   ]
+  ]
+ },
+ {
+  "name": "Bell Tower Gambit",
+  "eco": "C77",
+  "color": "w",
+  "start": 10,
+  "intro": "Try an Evans-style pawn offer in the Spanish. The bishop already sits on a4. Black can accept with check, so plan your reply first.",
+  "title": "Experiment · Spanish diversion",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bb5",
+   "a6",
+   "Ba4",
+   "Nf6",
+   "d3",
+   "Bc5",
+   "b4",
+   "Bxb4+",
+   "c3",
+   "Ba5",
+   "Bxc6",
+   "dxc6",
+   "Qc2"
+  ],
+  "note": "Block the check with c3 and attack the bishop at once. Trading on c6 doubles Black’s pawns but gives Black the bishop pair.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    26,
+    "d4"
+   ],
+   [
+    25,
+    "a6"
+   ],
+   [
+    26,
+    "Ba4"
+   ],
+   [
+    25,
+    "Nf6"
+   ],
+   [
+    25,
+    "d3"
+   ],
+   [
+    26,
+    "Bc5"
+   ],
+   [
+    22,
+    "Nc3"
+   ],
+   [
+    -65,
+    "Bxb4+"
+   ],
+   [
+    -70,
+    "c3"
+   ],
+   [
+    -73,
+    "Bd6"
+   ],
+   [
+    -43,
+    "Bxc6"
+   ],
+   [
+    -40,
+    "dxc6"
+   ],
+   [
+    -59,
+    "Qa4"
+   ],
+   [
+    -73,
+    "Nd7"
+   ]
+  ]
+ },
+ {
+  "name": "Crosswind Gambit",
+  "eco": "D00",
+  "color": "b",
+  "start": 9,
+  "intro": "Against the London, prepare e5 with f6. The pawn invites dxe5, pulling White’s d-pawn away from the center before you chase the bishop.",
+  "title": "Experiment · London counterstrike",
+  "moves": [
+   "d4",
+   "d5",
+   "Bf4",
+   "c5",
+   "e3",
+   "Nc6",
+   "c3",
+   "f6",
+   "Nf3",
+   "e5",
+   "dxe5",
+   "g5",
+   "Bg3",
+   "g4",
+   "Nh4",
+   "fxe5"
+  ],
+  "note": "Play g5 and g4 with tempo. The f-pawn can recover e5, but your king is exposed. Watch for checks on the light squares.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    25,
+    "Nf3"
+   ],
+   [
+    8,
+    "Nf6"
+   ],
+   [
+    12,
+    "e3"
+   ],
+   [
+    16,
+    "Nf6"
+   ],
+   [
+    23,
+    "Nf3"
+   ],
+   [
+    -6,
+    "Qb6"
+   ],
+   [
+    39,
+    "Nf3"
+   ],
+   [
+    34,
+    "g5"
+   ],
+   [
+    50,
+    "dxe5"
+   ],
+   [
+    33,
+    "g5"
+   ],
+   [
+    36,
+    "Bg3"
+   ],
+   [
+    45,
+    "g4"
+   ],
+   [
+    80,
+    "Nh4"
+   ],
+   [
+    75,
+    "fxe5"
+   ],
+   [
+    74,
+    "e4"
+   ]
+  ]
+ },
+ {
+  "name": "Undertow Gambit",
+  "eco": "A29",
+  "color": "b",
+  "start": 7,
+  "intro": "Reverse the Danish idea against the English. Offer c6 to divert the pawn on d5 and open a square for your queen’s knight.",
+  "title": "Experiment · Reversed Danish",
+  "moves": [
+   "c4",
+   "e5",
+   "Nc3",
+   "Nf6",
+   "g3",
+   "d5",
+   "cxd5",
+   "c6",
+   "dxc6",
+   "Nxc6",
+   "Bg2",
+   "Bc5",
+   "Nf3",
+   "O-O"
+  ],
+  "note": "The knight develops with a capture. The bishop eyes f2. Castle quickly because White has an extra pawn if the attack fades.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    14,
+    "e5"
+   ],
+   [
+    15,
+    "g3"
+   ],
+   [
+    5,
+    "Nf6"
+   ],
+   [
+    7,
+    "Nf3"
+   ],
+   [
+    -1,
+    "c6"
+   ],
+   [
+    6,
+    "cxd5"
+   ],
+   [
+    6,
+    "Nxd5"
+   ],
+   [
+    57,
+    "dxc6"
+   ],
+   [
+    65,
+    "Nxc6"
+   ],
+   [
+    65,
+    "Nf3"
+   ],
+   [
+    35,
+    "h6"
+   ],
+   [
+    51,
+    "Nf3"
+   ],
+   [
+    52,
+    "O-O"
+   ],
+   [
+    56,
+    "d3"
+   ]
+  ]
+ },
+ {
+  "name": "Rookfall Gambit",
+  "eco": "B31",
+  "color": "w",
+  "start": 8,
+  "intro": "An extreme Rossolimo experiment. Pushing b4 opens the long diagonal to your rook. The pawn capture is tempting but Black can take much more.",
+  "title": "Experiment · Rook sacrifice",
+  "moves": [
+   "e4",
+   "c5",
+   "Nf3",
+   "Nc6",
+   "Bb5",
+   "g6",
+   "O-O",
+   "Bg7",
+   "b4",
+   "Bxa1",
+   "c3",
+   "a6",
+   "Bc4",
+   "cxb4"
+  ],
+  "note": "Black can ignore b4 and take the rook on a1. The c-pawn then cuts off the bishop. Study the refutation before risking this in a game.",
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    38,
+    "Nf3"
+   ],
+   [
+    45,
+    "a6"
+   ],
+   [
+    43,
+    "Bb5"
+   ],
+   [
+    39,
+    "g6"
+   ],
+   [
+    31,
+    "c3"
+   ],
+   [
+    30,
+    "Bg7"
+   ],
+   [
+    31,
+    "Bxc6"
+   ],
+   [
+    -375,
+    "Bxa1"
+   ],
+   [
+    -376,
+    "bxc5"
+   ],
+   [
+    -373,
+    "cxb4"
+   ],
+   [
+    -339,
+    "Bc4"
+   ],
+   [
+    -384,
+    "b5"
+   ],
+   [
+    -317,
+    "Qb3"
+   ]
+  ]
+ },
+ {
+  "name": "Italian Game",
+  "eco": "C50",
+  "color": "w",
+  "start": 0,
+  "intro": "Develop with Nf3 and Bc4. The bishop looks at f7, the pawn defended only by the king.",
+  "title": "Main study",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bc4",
+   "Bc5",
+   "c3",
+   "Nf6",
+   "d3",
+   "d6",
+   "O-O",
+   "O-O",
+   "Re1",
+   "a6",
+   "Bb3"
+  ],
+  "note": "Build the center patiently. The rook supports e4 so you can prepare d4. Retreat the bishop to b3 before the queenside expands.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    26,
+    "d4"
+   ],
+   [
+    19,
+    "Nf6"
+   ],
+   [
+    27,
+    "O-O"
+   ],
+   [
+    26,
+    "Nf6"
+   ],
+   [
+    29,
+    "d3"
+   ],
+   [
+    20,
+    "d6"
+   ],
+   [
+    20,
+    "h3"
+   ],
+   [
+    19,
+    "h6"
+   ],
+   [
+    12,
+    "b4"
+   ],
+   [
+    6,
+    "Be6"
+   ],
+   [
+    15,
+    "h3"
+   ],
+   [
+    26,
+    "h6"
+   ]
+  ]
+ },
+ {
+  "name": "Ruy Lopez",
+  "eco": "C84",
+  "color": "w",
+  "start": 0,
+  "intro": "Put pressure on the knight that protects e5. The threat to the pawn matters more than taking it immediately.",
+  "title": "Main study",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "Bb5",
+   "a6",
+   "Ba4",
+   "Nf6",
+   "O-O",
+   "Be7",
+   "Re1",
+   "b5",
+   "Bb3",
+   "d6",
+   "c3",
+   "O-O",
+   "h3"
+  ],
+  "note": "Keep the bishop pair and make room on c2 for the bishop. Prevent a pin with h3 before pushing d4.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    26,
+    "d4"
+   ],
+   [
+    25,
+    "a6"
+   ],
+   [
+    26,
+    "Ba4"
+   ],
+   [
+    25,
+    "Nf6"
+   ],
+   [
+    25,
+    "d3"
+   ],
+   [
+    27,
+    "b5"
+   ],
+   [
+    35,
+    "d4"
+   ],
+   [
+    32,
+    "b5"
+   ],
+   [
+    38,
+    "Bb3"
+   ],
+   [
+    30,
+    "O-O"
+   ],
+   [
+    43,
+    "c3"
+   ],
+   [
+    39,
+    "O-O"
+   ],
+   [
+    47,
+    "h3"
+   ],
+   [
+    45,
+    "Be6"
+   ]
+  ]
+ },
+ {
+  "name": "London System",
+  "eco": "D02",
+  "color": "w",
+  "start": 0,
+  "intro": "Bring the dark bishop out before e3 closes the diagonal. Build a sturdy d4, e3 and c3 triangle.",
+  "title": "Main study",
+  "moves": [
+   "d4",
+   "d5",
+   "Bf4",
+   "Nf6",
+   "e3",
+   "c5",
+   "c3",
+   "Nc6",
+   "Nd2",
+   "e6",
+   "Ngf3",
+   "Bd6",
+   "Bg3",
+   "O-O",
+   "Bd3"
+  ],
+  "note": "Keep control of e5. If Black exchanges on g3, recapturing with the h-pawn opens the rook’s file.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    25,
+    "Nf3"
+   ],
+   [
+    8,
+    "Nf6"
+   ],
+   [
+    17,
+    "Nf3"
+   ],
+   [
+    21,
+    "Bg4"
+   ],
+   [
+    27,
+    "Nc3"
+   ],
+   [
+    4,
+    "Nc6"
+   ],
+   [
+    13,
+    "Nf3"
+   ],
+   [
+    7,
+    "Bf5"
+   ],
+   [
+    23,
+    "Ngf3"
+   ],
+   [
+    27,
+    "Bd6"
+   ],
+   [
+    21,
+    "Bb5"
+   ],
+   [
+    5,
+    "O-O"
+   ],
+   [
+    6,
+    "Bd3"
+   ],
+   [
+    26,
+    "Ng4"
+   ]
+  ]
+ },
+ {
+  "name": "English Opening",
+  "eco": "A25",
+  "color": "w",
+  "start": 0,
+  "intro": "Control d5 from the flank. A knight on c3 and bishop on g2 add pressure without committing the d-pawn.",
+  "title": "Main study",
+  "moves": [
+   "c4",
+   "e5",
+   "Nc3",
+   "Nc6",
+   "g3",
+   "g6",
+   "Bg2",
+   "Bg7",
+   "d3",
+   "d6",
+   "Nf3",
+   "Nge7",
+   "O-O",
+   "O-O",
+   "Rb1"
+  ],
+  "note": "The rook supports b4. Look for space on the queenside while Black tries to expand with f5.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    14,
+    "e5"
+   ],
+   [
+    15,
+    "g3"
+   ],
+   [
+    5,
+    "Nf6"
+   ],
+   [
+    24,
+    "g3"
+   ],
+   [
+    22,
+    "Bb4"
+   ],
+   [
+    19,
+    "d3"
+   ],
+   [
+    28,
+    "Bg7"
+   ],
+   [
+    25,
+    "d3"
+   ],
+   [
+    24,
+    "Nf6"
+   ],
+   [
+    28,
+    "Nf3"
+   ],
+   [
+    23,
+    "Nge7"
+   ],
+   [
+    18,
+    "O-O"
+   ],
+   [
+    17,
+    "a5"
+   ],
+   [
+    16,
+    "Rb1"
+   ],
+   [
+    15,
+    "a5"
+   ]
+  ]
+ },
+ {
+  "name": "Catalan Opening",
+  "eco": "E04",
+  "color": "w",
+  "start": 0,
+  "intro": "Combine a d4 center with a long-range bishop on g2. Give the bishop a clear path by moving the f3-knight at the right time.",
+  "title": "Main study",
+  "moves": [
+   "d4",
+   "Nf6",
+   "c4",
+   "e6",
+   "Nf3",
+   "d5",
+   "g3",
+   "Be7",
+   "Bg2",
+   "O-O",
+   "O-O",
+   "dxc4",
+   "Qc2",
+   "a6",
+   "Qxc4"
+  ],
+  "note": "Use the queen to regain c4. Keep pressure on the long diagonal before Black can finish developing the queenside.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    29,
+    "c4"
+   ],
+   [
+    25,
+    "e6"
+   ],
+   [
+    22,
+    "Nc3"
+   ],
+   [
+    20,
+    "d5"
+   ],
+   [
+    25,
+    "Nc3"
+   ],
+   [
+    25,
+    "c5"
+   ],
+   [
+    34,
+    "Bg2"
+   ],
+   [
+    35,
+    "O-O"
+   ],
+   [
+    38,
+    "O-O"
+   ],
+   [
+    37,
+    "c5"
+   ],
+   [
+    26,
+    "Ne5"
+   ],
+   [
+    22,
+    "b5"
+   ],
+   [
+    42,
+    "a4"
+   ],
+   [
+    11,
+    "b5"
+   ]
+  ]
+ },
+ {
+  "name": "Scotch Game",
+  "eco": "C45",
+  "color": "w",
+  "start": 0,
+  "intro": "Trade a central pawn early to clear lines for your pieces. Recapture with the knight and contest the center.",
+  "title": "Main study",
+  "moves": [
+   "e4",
+   "e5",
+   "Nf3",
+   "Nc6",
+   "d4",
+   "exd4",
+   "Nxd4",
+   "Bc5",
+   "Be3",
+   "Qf6",
+   "c3",
+   "Nge7",
+   "Bc4",
+   "O-O",
+   "O-O"
+  ],
+  "note": "The bishop and c-pawn defend d4. Finish development before starting a kingside attack.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    32,
+    "Nf3"
+   ],
+   [
+    37,
+    "Nc6"
+   ],
+   [
+    26,
+    "d4"
+   ],
+   [
+    40,
+    "exd4"
+   ],
+   [
+    35,
+    "Nxd4"
+   ],
+   [
+    36,
+    "Nf6"
+   ],
+   [
+    32,
+    "Be3"
+   ],
+   [
+    12,
+    "Qf6"
+   ],
+   [
+    19,
+    "c3"
+   ],
+   [
+    27,
+    "Nge7"
+   ],
+   [
+    25,
+    "Bc4"
+   ],
+   [
+    24,
+    "Qg6"
+   ],
+   [
+    33,
+    "O-O"
+   ],
+   [
+    30,
+    "a5"
+   ]
+  ]
+ },
+ {
+  "name": "Sicilian Defense",
+  "eco": "B90",
+  "color": "b",
+  "start": 1,
+  "intro": "Answer e4 with the c-pawn to create an asymmetric game. Trade on d4 to open the c-file for your rook.",
+  "title": "Main study",
+  "moves": [
+   "e4",
+   "c5",
+   "Nf3",
+   "d6",
+   "d4",
+   "cxd4",
+   "Nxd4",
+   "Nf6",
+   "Nc3",
+   "a6",
+   "Be3",
+   "e5",
+   "Nb3",
+   "Be6"
+  ],
+  "note": "The Najdorf move a6 stops a piece from landing on b5. Gain time against the knight with e5, then watch the weak d5 square.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    38,
+    "Nf3"
+   ],
+   [
+    45,
+    "a6"
+   ],
+   [
+    27,
+    "Nc3"
+   ],
+   [
+    1,
+    "cxd4"
+   ],
+   [
+    34,
+    "Nxd4"
+   ],
+   [
+    36,
+    "Nf6"
+   ],
+   [
+    33,
+    "Nc3"
+   ],
+   [
+    40,
+    "a6"
+   ],
+   [
+    36,
+    "Qe2"
+   ],
+   [
+    15,
+    "e5"
+   ],
+   [
+    25,
+    "Nb3"
+   ],
+   [
+    18,
+    "Ng4"
+   ],
+   [
+    49,
+    "Qd2"
+   ]
+  ]
+ },
+ {
+  "name": "Caro-Kann Defense",
+  "eco": "B12",
+  "color": "b",
+  "start": 1,
+  "intro": "Support d5 with c6 so you can attack the center and develop your light bishop before playing e6.",
+  "title": "Main study",
+  "moves": [
+   "e4",
+   "c6",
+   "d4",
+   "d5",
+   "e5",
+   "Bf5",
+   "Nf3",
+   "e6",
+   "Be2",
+   "c5",
+   "O-O",
+   "Nc6",
+   "Be3",
+   "cxd4"
+  ],
+  "note": "The c-pawn attacks the base of White’s chain. Add a knight on c6 and put more pressure on d4.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    70,
+    "d4"
+   ],
+   [
+    71,
+    "d5"
+   ],
+   [
+    73,
+    "e5"
+   ],
+   [
+    67,
+    "c5"
+   ],
+   [
+    80,
+    "Nc3"
+   ],
+   [
+    36,
+    "e6"
+   ],
+   [
+    32,
+    "Nc3"
+   ],
+   [
+    34,
+    "h6"
+   ],
+   [
+    38,
+    "Be3"
+   ],
+   [
+    29,
+    "Nc6"
+   ],
+   [
+    25,
+    "c3"
+   ],
+   [
+    19,
+    "cxd4"
+   ],
+   [
+    21,
+    "Nxd4"
+   ]
+  ]
+ },
+ {
+  "name": "French Defense",
+  "eco": "C02",
+  "color": "b",
+  "start": 1,
+  "intro": "Challenge e4 with d5. When White pushes past, strike at d4 with c5 instead of attacking the front of the chain.",
+  "title": "Main study",
+  "moves": [
+   "e4",
+   "e6",
+   "d4",
+   "d5",
+   "e5",
+   "c5",
+   "c3",
+   "Nc6",
+   "Nf3",
+   "Qb6",
+   "a3",
+   "Nh6",
+   "b4",
+   "cxd4"
+  ],
+  "note": "The queen attacks d4 and b2. The knight can travel from h6 to f5, adding pressure to the center.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    32,
+    "e5"
+   ],
+   [
+    46,
+    "d4"
+   ],
+   [
+    46,
+    "d5"
+   ],
+   [
+    64,
+    "Nc3"
+   ],
+   [
+    28,
+    "c5"
+   ],
+   [
+    30,
+    "c3"
+   ],
+   [
+    38,
+    "Nc6"
+   ],
+   [
+    38,
+    "Nf3"
+   ],
+   [
+    39,
+    "Nge7"
+   ],
+   [
+    43,
+    "Be2"
+   ],
+   [
+    43,
+    "c4"
+   ],
+   [
+    79,
+    "b4"
+   ],
+   [
+    90,
+    "cxd4"
+   ],
+   [
+    88,
+    "Bxh6"
+   ]
+  ]
+ },
+ {
+  "name": "King’s Indian Defense",
+  "eco": "E90",
+  "color": "b",
+  "start": 1,
+  "intro": "Let White build a broad pawn center. Prepare a counterattack with a bishop on g7, a safe king and a timely e5.",
+  "title": "Main study",
+  "moves": [
+   "d4",
+   "Nf6",
+   "c4",
+   "g6",
+   "Nc3",
+   "Bg7",
+   "e4",
+   "d6",
+   "Nf3",
+   "O-O",
+   "Be2",
+   "e5",
+   "O-O",
+   "Nc6",
+   "d5",
+   "Ne7"
+  ],
+  "note": "The retreat to e7 keeps the knight active and helps prepare f5. White will try to open the queenside first.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    29,
+    "c4"
+   ],
+   [
+    25,
+    "e6"
+   ],
+   [
+    41,
+    "Nc3"
+   ],
+   [
+    35,
+    "d5"
+   ],
+   [
+    65,
+    "e4"
+   ],
+   [
+    62,
+    "d6"
+   ],
+   [
+    65,
+    "h3"
+   ],
+   [
+    61,
+    "O-O"
+   ],
+   [
+    49,
+    "Be2"
+   ],
+   [
+    47,
+    "e5"
+   ],
+   [
+    46,
+    "d5"
+   ],
+   [
+    14,
+    "exd4"
+   ],
+   [
+    49,
+    "d5"
+   ],
+   [
+    55,
+    "Ne7"
+   ],
+   [
+    55,
+    "h3"
+   ]
+  ]
+ },
+ {
+  "name": "Nimzo-Indian Defense",
+  "eco": "E20",
+  "color": "b",
+  "start": 1,
+  "intro": "Control e4 by pinning the knight on c3. Trading the bishop can weaken White’s pawn structure.",
+  "title": "Main study",
+  "moves": [
+   "d4",
+   "Nf6",
+   "c4",
+   "e6",
+   "Nc3",
+   "Bb4",
+   "e3",
+   "O-O",
+   "Bd3",
+   "d5",
+   "Nf3",
+   "c5",
+   "O-O",
+   "Nc6"
+  ],
+  "note": "Finish development and attack d4. Keep the pin until exchanging on c3 brings a concrete benefit.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    29,
+    "c4"
+   ],
+   [
+    25,
+    "e6"
+   ],
+   [
+    22,
+    "Nc3"
+   ],
+   [
+    25,
+    "Bb4"
+   ],
+   [
+    21,
+    "e3"
+   ],
+   [
+    19,
+    "c5"
+   ],
+   [
+    25,
+    "Bd3"
+   ],
+   [
+    24,
+    "c5"
+   ],
+   [
+    24,
+    "cxd5"
+   ],
+   [
+    13,
+    "c5"
+   ],
+   [
+    9,
+    "O-O"
+   ],
+   [
+    6,
+    "Nc6"
+   ],
+   [
+    4,
+    "h3"
+   ]
+  ]
+ },
+ {
+  "name": "Slav Defense",
+  "eco": "D10",
+  "color": "b",
+  "start": 1,
+  "intro": "Defend d5 with the c-pawn. Keep the diagonal open for the bishop on c8.",
+  "title": "Main study",
+  "moves": [
+   "d4",
+   "d5",
+   "c4",
+   "c6",
+   "Nf3",
+   "Nf6",
+   "Nc3",
+   "dxc4",
+   "a4",
+   "Bf5",
+   "e3",
+   "e6",
+   "Bxc4",
+   "Bb4"
+  ],
+  "note": "White’s a4 prevents b5. Develop the bishop to f5 before e6, then pin the knight on c3.",
+  "opening": true,
+  "checks": [
+   [
+    40,
+    "e4"
+   ],
+   [
+    25,
+    "d5"
+   ],
+   [
+    25,
+    "Nf3"
+   ],
+   [
+    27,
+    "e6"
+   ],
+   [
+    44,
+    "e3"
+   ],
+   [
+    30,
+    "dxc4"
+   ],
+   [
+    34,
+    "e3"
+   ],
+   [
+    30,
+    "e6"
+   ],
+   [
+    35,
+    "a4"
+   ],
+   [
+    22,
+    "Bf5"
+   ],
+   [
+    25,
+    "e3"
+   ],
+   [
+    22,
+    "e6"
+   ],
+   [
+    25,
+    "Bxc4"
+   ],
+   [
+    28,
+    "Bb4"
+   ],
+   [
+    31,
+    "O-O"
+   ]
+  ]
+ }
+]

@@ -1,0 +1,130 @@
+.lab {
+  max-width: calc(var(--board) + 26px + var(--gap) + var(--card));
+  margin: auto;
+  padding: 10px 0 24px;
+}
+.labtools {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+.labtools .seg {
+  max-width: 460px;
+  margin-right: auto;
+}
+.labtools select {
+  padding: 11px;
+}
+.labgrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(306px, 1fr);
+  gap: 18px;
+  margin: 18px 0;
+}
+.scores,
+.labgrid article {
+  background: var(--panel);
+  border-radius: 12px;
+  max-height: max(435px, calc(100vh - 290px));
+  overflow: auto;
+}
+.labrow {
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(54px, 0.78fr) minmax(48px, 0.65fr) minmax(
+      52px,
+      0.65fr
+    );
+  gap: 6px;
+  align-items: center;
+  text-align: right;
+  white-space: normal;
+  border-radius: 0;
+  background: none;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--border);
+  font-variant-numeric: tabular-nums;
+  font-weight: 520;
+}
+.labrow > span:first-child {
+  display: flex;
+  align-items: center;
+  text-align: left;
+  gap: 9px;
+  font-weight: 680;
+}
+.labrow img {
+  width: 26px;
+  padding: 2px;
+  background: #aaa69c;
+  border-radius: 6px;
+}
+.labrow b,
+.labgrid article h3 {
+  color: var(--accent);
+}
+.labrow.picked {
+  background: #414936;
+  box-shadow: inset 4px 0 var(--accent);
+}
+.labrow.labels {
+  position: sticky;
+  top: 0;
+  background: #242320;
+  font-size: 12px;
+  color: var(--muted);
+}
+.labgrid article {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+.labgrid article > * {
+  flex-shrink: 0;
+}
+.labgrid article h3 {
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  font-size: 16px;
+}
+.labgrid article strong {
+  line-height: 1.6;
+  user-select: text;
+}
+.labgrid article .line,
+.lab .method {
+  color: var(--muted);
+  font-size: 12px;
+}
+.labgrid article .actions {
+  margin-top: auto;
+}
+.ratio {
+  display: flex;
+  height: 8px;
+  overflow: hidden;
+  background: #dd8664;
+  border-radius: 7px;
+}
+.ratio i:first-child {
+  background: #94bf65;
+}
+.ratio i + i {
+  background: #b4b0a9;
+}
+@media (max-width: 1190px) {
+  .labrow {
+    font-size: 13px;
+    padding: 10px;
+  }
+  .labgrid article {
+    padding: 15px;
+    gap: 9px;
+  }
+  .labrow small {
+    display: none;
+  }
+}
